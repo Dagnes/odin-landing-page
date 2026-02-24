@@ -1,0 +1,158 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.signup-button {
+    background-color: #3882F6;
+    color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 8px;
+    border-style: none;
+}
+
+.header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+
+.header-logo {
+    align-self: center;
+}
+
+.links-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.hero-container {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 80px;
+    padding: 100px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.hero-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin-bottom: 10px;
+}
+
+.hero-image {
+    background-color: gray;
+    color: #E5E7EB;
+    padding: 40px;
+    height: auto;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.information-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.information-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    padding: 40px;
+    align-self: center;
+}
+
+.illustration-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 160px;
+}
+
+.illustration {
+    height: 140px;
+    width: 140px;
+}
+
+.illustration-image {
+    border: 2px solid #3882F6;
+    border-radius: 8px;
+    height: 140px;
+    width: 140px;
+}
+
+.illustration-text {
+    text-align: center;
+}
+
+.quote-container {
+    background-color: #E5E7EB;
+    flex-grow: 1;
+    padding: 50px 160px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+}
+
+.quote-name {
+    text-align: right;
+    font-weight: 900;
+}
+
+.signup-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #3882F6;
+    margin: 4em 8em;
+    padding: 2em 4em;
+    border-radius: 8px;
+}
+
+.signup-text {
+    color: white;
+}
+
+.signup-header {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.signup-container .signup-button {
+    border: 2px solid white;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 30px;
+}
